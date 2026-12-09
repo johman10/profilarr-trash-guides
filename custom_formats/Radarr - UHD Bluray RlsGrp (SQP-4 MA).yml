@@ -32,6 +32,11 @@ conditions:
   required: false
   type: release_group
   pattern: CtrlHD
+- name: Radarr - ATELiER
+  negate: false
+  required: false
+  type: release_group
+  pattern: Radarr - ATELiER
 - name: Radarr - DON
   negate: false
   required: false
