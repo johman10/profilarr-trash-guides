@@ -1,5 +1,5 @@
 name: AIUS
-pattern: \b(AIUS)\b
+pattern: \b(AIU(P|S|PS))\b
 description: ''
 tags:
 - Radarr

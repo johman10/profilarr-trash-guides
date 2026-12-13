@@ -2,6 +2,7 @@ name: Radarr - Black and White Editions
 description: '[Custom format from TRaSH-Guides.](https://trash-guides.info/Radarr/Radarr-collection-of-custom-formats#black-and-white-editions)'
 tags:
 - Radarr
+- Release Group
 - Release Title
 conditions:
 - name: Radarr - Blackout-B&W-Black&Chrome
@@ -39,4 +40,9 @@ conditions:
   required: false
   type: release_title
   pattern: Radarr - Darkness and Light
+- name: Radarr - Not Noir RlsGrp
+  negate: true
+  required: true
+  type: release_group
+  pattern: Radarr - Noir RlsGrp
 tests: []

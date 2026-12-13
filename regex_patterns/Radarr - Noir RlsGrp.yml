@@ -1,0 +1,6 @@
+name: Radarr - Noir RlsGrp
+pattern: ^(Noir)$
+description: ''
+tags:
+- Radarr
+tests: []
