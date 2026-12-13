@@ -1,0 +1,13 @@
+DELETE FROM "regular_expression_tags" WHERE "regular_expression_name" IS 'AIUS [9a06520870]' AND "tag_name" IS 'Radarr';
+DELETE FROM "regular_expression_tags" WHERE "regular_expression_name" IS 'AIUS [9a06520870]' AND "tag_name" IS 'Sonarr';
+DELETE FROM "regular_expressions" WHERE "name" IS 'AIUS [9a06520870]' AND "pattern" IS '\b(AIUS)\b' AND "regex101_id" IS NULL AND "description" IS NULL;
+INSERT INTO "regular_expressions" ("name", "pattern") VALUES ('AIUS [34da5721ef]', '\b(AIU(P|S|PS))\b');
+INSERT INTO "regular_expressions" ("name", "pattern") VALUES ('Not Noir RlsGrp [043216ee34]', '^(Noir)$');
+INSERT INTO "custom_format_conditions" ("name", "type", "arr_type", "negate", "required", "custom_format_name") VALUES ('Not Noir RlsGrp', 'release_group', 'radarr', 1, 1, 'Radarr - Black and White Editions');
+INSERT INTO "regular_expression_tags" ("regular_expression_name", "tag_name") VALUES ('AIUS [34da5721ef]', 'Radarr');
+INSERT INTO "regular_expression_tags" ("regular_expression_name", "tag_name") VALUES ('AIUS [34da5721ef]', 'Sonarr');
+INSERT INTO "regular_expression_tags" ("regular_expression_name", "tag_name") VALUES ('Not Noir RlsGrp [043216ee34]', 'Radarr');
+INSERT INTO "custom_format_tags" ("custom_format_name", "tag_name") VALUES ('Radarr - Black and White Editions', 'Release Group');
+UPDATE "condition_patterns" SET "regular_expression_name" = 'AIUS [34da5721ef]' WHERE "custom_format_name" IS 'Radarr - Upscaled' AND "condition_name" IS 'AIUS' AND "regular_expression_name" IS 'AIUS [9a06520870]';
+UPDATE "condition_patterns" SET "regular_expression_name" = 'AIUS [34da5721ef]' WHERE "custom_format_name" IS 'Sonarr - Upscaled' AND "condition_name" IS 'AIUS' AND "regular_expression_name" IS 'AIUS [9a06520870]';
+INSERT INTO "condition_patterns" ("custom_format_name", "condition_name", "regular_expression_name") VALUES ('Radarr - Black and White Editions', 'Not Noir RlsGrp', 'Not Noir RlsGrp [043216ee34]');
