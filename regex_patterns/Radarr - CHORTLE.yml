@@ -1,0 +1,6 @@
+name: Radarr - CHORTLE
+pattern: ^(CHORTLE)$
+description: ''
+tags:
+- Radarr
+tests: []

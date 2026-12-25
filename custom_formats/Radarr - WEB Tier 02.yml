@@ -5,6 +5,11 @@ tags:
 - Release Group
 - Source
 conditions:
+- name: Radarr - CHORTLE
+  negate: false
+  required: false
+  type: release_group
+  pattern: Radarr - CHORTLE
 - name: Radarr - dB
   negate: false
   required: false
