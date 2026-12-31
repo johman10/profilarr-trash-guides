@@ -6,26 +6,76 @@ tags:
 - Resolution
 - Source
 conditions:
+- name: Sonarr - Amazon
+  negate: false
+  required: false
+  type: release_title
+  pattern: Amazon
+- name: Sonarr - Apple TV
+  negate: false
+  required: false
+  type: release_title
+  pattern: Apple TV
+- name: Sonarr - Apple TV+
+  negate: false
+  required: false
+  type: release_title
+  pattern: Apple TV+
 - name: Sonarr - Disney+
   negate: false
   required: false
   type: release_title
   pattern: Disney+
+- name: Sonarr - HBO
+  negate: false
+  required: false
+  type: release_title
+  pattern: HBO (1)
 - name: Sonarr - HBO Max
   negate: false
   required: false
   type: release_title
   pattern: HBO Max
+- name: Sonarr - HBO Rename
+  negate: false
+  required: false
+  type: release_title
+  pattern: HBO Rename
 - name: Sonarr - HMAX Rename
   negate: false
   required: false
   type: release_title
   pattern: HMAX Rename
+- name: Sonarr - iT Rename
+  negate: false
+  required: false
+  type: release_title
+  pattern: iT Rename
+- name: Sonarr - iTunes
+  negate: false
+  required: false
+  type: release_title
+  pattern: iTunes
+- name: Sonarr - Max
+  negate: false
+  required: false
+  type: release_title
+  pattern: Max (1)
+- name: Sonarr - MAX Rename
+  negate: false
+  required: false
+  type: release_title
+  pattern: MAX Rename
 - name: Sonarr - Netflix
   negate: false
   required: false
   type: release_title
   pattern: Netflix
+- name: Sonarr - 2160p
+  negate: false
+  required: true
+  type: resolution
+  resolution: 2160p
 - name: Sonarr - WEBDL
   negate: false
   required: false
@@ -36,9 +86,4 @@ conditions:
   required: false
   type: source
   source: webrip
-- name: Sonarr - 2160p
-  negate: false
-  required: true
-  type: resolution
-  resolution: 2160p
 tests: []

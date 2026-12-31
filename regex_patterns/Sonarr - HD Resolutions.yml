@@ -1,0 +1,6 @@
+name: Sonarr - HD Resolutions
+pattern: \b(720p|1080p)\b
+description: ''
+tags:
+- Sonarr
+tests: []

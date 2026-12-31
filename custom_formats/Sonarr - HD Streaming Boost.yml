@@ -3,14 +3,63 @@ description: '[Custom format from TRaSH-Guides.](https://trash-guides.info/Sonar
 tags:
 - Sonarr
 - Release Title
-- Resolution
 - Source
 conditions:
+- name: Sonarr - Amazon
+  negate: false
+  required: false
+  type: release_title
+  pattern: Amazon
+- name: Sonarr - Apple TV
+  negate: false
+  required: false
+  type: release_title
+  pattern: Apple TV
+- name: Sonarr - Apple TV+
+  negate: false
+  required: false
+  type: release_title
+  pattern: Apple TV+
+- name: Sonarr - Crunchyroll
+  negate: false
+  required: false
+  type: release_title
+  pattern: Sonarr - Crunchyroll
 - name: Sonarr - Disney+
   negate: false
   required: false
   type: release_title
   pattern: Disney+
+- name: Sonarr - HBO
+  negate: false
+  required: false
+  type: release_title
+  pattern: HBO (1)
+- name: Sonarr - HBO Rename
+  negate: false
+  required: false
+  type: release_title
+  pattern: HBO Rename
+- name: Sonarr - iT Rename
+  negate: false
+  required: false
+  type: release_title
+  pattern: iT Rename
+- name: Sonarr - iTunes
+  negate: false
+  required: false
+  type: release_title
+  pattern: iTunes
+- name: Sonarr - Star+
+  negate: false
+  required: false
+  type: release_title
+  pattern: Star+
+- name: Sonarr - HD Resolutions
+  negate: false
+  required: true
+  type: release_title
+  pattern: Sonarr - HD Resolutions
 - name: Sonarr - WEBDL
   negate: false
   required: false
@@ -21,9 +70,4 @@ conditions:
   required: false
   type: source
   source: webrip
-- name: Sonarr - 1080p
-  negate: false
-  required: true
-  type: resolution
-  resolution: 1080p
 tests: []
