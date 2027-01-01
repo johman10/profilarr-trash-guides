@@ -42,11 +42,6 @@ conditions:
   required: false
   type: release_group
   pattern: HONE
-- name: Radarr - PTer
-  negate: false
-  required: false
-  type: release_group
-  pattern: PTer
 - name: Radarr - SPHD
   negate: false
   required: false

@@ -1,0 +1,7 @@
+name: sh4down
+pattern: ^(sh4down)$
+description: ''
+tags:
+- Radarr
+- Sonarr
+tests: []

@@ -37,6 +37,11 @@ conditions:
   required: false
   type: release_group
   pattern: Radarr - HQMUX
+- name: Radarr - PTer
+  negate: false
+  required: false
+  type: release_group
+  pattern: PTer
 - name: Radarr - RandomBytes
   negate: false
   required: false

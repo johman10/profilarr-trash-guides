@@ -44,6 +44,11 @@ conditions:
   required: false
   type: release_group
   pattern: CYPHER
+- name: Radarr - EMUWAREZ
+  negate: false
+  required: false
+  type: release_group
+  pattern: EMUWAREZ
 - name: Radarr - EniaHD
   negate: false
   required: false
@@ -124,6 +129,11 @@ conditions:
   required: false
   type: release_group
   pattern: RK
+- name: Radarr - sh4down
+  negate: false
+  required: false
+  type: release_group
+  pattern: sh4down
 - name: Radarr - SiGLA
   negate: false
   required: false

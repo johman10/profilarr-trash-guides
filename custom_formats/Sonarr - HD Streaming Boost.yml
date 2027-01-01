@@ -3,6 +3,7 @@ description: '[Custom format from TRaSH-Guides.](https://trash-guides.info/Sonar
 tags:
 - Sonarr
 - Release Title
+- Resolution
 - Source
 conditions:
 - name: Sonarr - Amazon
@@ -55,11 +56,16 @@ conditions:
   required: false
   type: release_title
   pattern: Star+
-- name: Sonarr - HD Resolutions
+- name: Sonarr - 720p
   negate: false
-  required: true
-  type: release_title
-  pattern: Sonarr - HD Resolutions
+  required: false
+  type: resolution
+  resolution: 720p
+- name: Sonarr - 1080p
+  negate: false
+  required: false
+  type: resolution
+  resolution: 1080p
 - name: Sonarr - WEBDL
   negate: false
   required: false

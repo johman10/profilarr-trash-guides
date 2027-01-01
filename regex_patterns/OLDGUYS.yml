@@ -1,0 +1,7 @@
+name: OLDGUYS
+pattern: ^(OLDGUYS)$
+description: ''
+tags:
+- Radarr
+- Sonarr
+tests: []

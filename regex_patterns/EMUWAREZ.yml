@@ -1,0 +1,7 @@
+name: EMUWAREZ
+pattern: ^(EMUWAREZ)$
+description: ''
+tags:
+- Radarr
+- Sonarr
+tests: []

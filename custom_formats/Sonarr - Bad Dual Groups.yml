@@ -49,6 +49,11 @@ conditions:
   required: false
   type: release_group
   pattern: CYPHER
+- name: Sonarr - EMUWAREZ
+  negate: false
+  required: false
+  type: release_group
+  pattern: EMUWAREZ
 - name: Sonarr - EniaHD
   negate: false
   required: false
@@ -119,6 +124,11 @@ conditions:
   required: false
   type: release_group
   pattern: RK
+- name: Sonarr - sh4down
+  negate: false
+  required: false
+  type: release_group
+  pattern: sh4down
 - name: Sonarr - SiGLA
   negate: false
   required: false

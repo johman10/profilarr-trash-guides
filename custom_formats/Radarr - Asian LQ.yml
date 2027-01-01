@@ -14,6 +14,11 @@ conditions:
   required: false
   type: release_group
   pattern: Luvmichelle
+- name: Radarr - M4gN3T0
+  negate: false
+  required: false
+  type: release_group
+  pattern: M4gN3T0
 - name: Radarr - MagicStar
   negate: false
   required: false
@@ -24,6 +29,11 @@ conditions:
   required: false
   type: release_group
   pattern: NEXT
+- name: Radarr - OLDGUYS
+  negate: false
+  required: false
+  type: release_group
+  pattern: OLDGUYS
 - name: Radarr - Taengoo
   negate: false
   required: false
